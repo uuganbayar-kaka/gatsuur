@@ -167,6 +167,8 @@ svg .rays { transform-box: fill-box; transform-origin: 50%; animation: spin 12s 
 }
 .card h4 { margin: 0; font-size: 15px; font-weight: 900; }
 .card p { margin: 0; font-size: 13px; opacity: .88; line-height: 1.45; }
+.story-btns { display: flex; gap: 8px; }
+.story-btns .btn { flex: 1; min-width: 0; }
 .btn.story-btn { background: #5a070cd9; border-color: #ffd36b80; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .story-modal { width: min(100%, 380px); max-height: 100%; display: flex; flex-direction: column; gap: 12px; animation: pop .35s; }
 .story-preview { display: block; width: auto; max-width: 100%; align-self: center; max-height: 62dvh; border-radius: 18px; box-shadow: 0 20px 40px #00000080; background: #3a0306; }
